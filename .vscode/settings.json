@@ -1,3 +1,9 @@
 {
-    "git.ignoreLimitWarning": true
+    "git.ignoreLimitWarning": true,
+    "background.windowBackgrounds": [
+        "c:/Users/MRX/Downloads/download \\(2\\).gif",
+        "c:/Users/MRX/Downloads/download \\(3\\).gif",
+        "c:/Users/MRX/Downloads/Namibia Park contact page.gif",
+        "c:/Users/MRX/Downloads/Photo by @zoinked.gif"
+    ]
 }
